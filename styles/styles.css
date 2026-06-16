@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/*Reset CSS*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+}
+
+/*body*/
+body{
+    font-family: "Inter", sans-serif;
+    background: #ffffff;
+    font-size: 62.5%;
+}
+
+/*Titulos + parrafos*/
+
+h1{
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 900;
+    font-size: 4.8rem;
+}
+
+h2{
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 2.4rem;
+}
+
+p{
+    font-size: 1rem;
+}
+
+figure img {
+    display: block;
+    max-width: 100%;
+}
+
+/* Contenedor */
+
+.contenedor {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/*Header*/
+
+header {
+    background: #F21B1B;
+}
+
+header .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo figure img {
+    max-width: 100px;
+}
+
+/*Nav*/
+
+header .contenedor nav ul {
+    display: flex;
+    gap: 15px;
+}
+
+nav li{
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    list-style-type: none;
+}
+
+nav li a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/*Main*/
+.hero h1{
+    color: #667307;
+}
+
+.tipoHamburguesas {
+    background: #8C0808;
+    padding: 80px 0px;
+}
+
+/*Secciones*/
+.hero, .menu-productos{
+    padding: 80px 0;
+}
+
+.hero .contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tipoHamburguesas .contenedor, .menu-productos .contenedor{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.top-menu {
+    padding: 40px 0 0;
+}
+
+.top-menu .contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*Articulos*/
+
+.tipoHamburguesas .contenedor article {
+    max-width: 350px;
+    padding: 20px;
+    box-sizing: border-box;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 30px;
+}
+
+.tipoHamburguesas .contenedor article h2 {
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin: 10px 0;
+}
+
+.tipoHamburguesas .contenedor article p {
+    text-align: center;
+    font-size: .9rem;
+    margin-bottom: 20px;
+}
+
+/*Menu*/
+
+.top-menu h2 {
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+.menu-productos .contenedor article {
+    max-width: 350px;
+    padding: 20px;
+    box-sizing: border-box;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #000;
+    border-radius: 35px;
+}
+
+.menu-productos .contenedor article h2 {
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin: 10px 0;
+}
+
+.menu-productos .contenedor article p {
+    text-align: center;
+    font-size: .9rem;
+    margin-bottom: 20px;
+}
+
+/*Footer*/
+
+footer {
+    background: #0D0D0D;
+}
+
+footer .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer .contenedor .info {
+    max-width: 100px;
+}
+
+footer .social {
+    padding: 40px 0;
+}
+
+footer .social ul {
+    display: flex;
+    gap: 10px;
+}
+
+footer .social ul li{
+    list-style-type: none;
+}
+
+footer .social ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: .8rem;
+}
+
+footer .copyright {
+    background: #000000;
+    padding: 15px 0;
+}
+
+footer .copyright .contenedor {
+    justify-content: center;
+}
+
+footer p{
+    color: #ffffff;
+    font-size: .8rem;
+    font-weight: 600;
+}
+
+
+
+
+
